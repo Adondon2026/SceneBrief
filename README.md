@@ -1,6 +1,6 @@
 # SceneBrief
 
-基于场景的可视化简报 / Scene-based visual briefings。面向工程技术叙事的场景可视化。支持按任务选用电影化情报或手绘微缩等视觉风格；借鉴动态情报简报语言，不复制原作资产。
+基于场景的可视化简报 / Scene-based visual briefings。面向工程技术叙事的电影化三维信息展示，参考老版《现代战争》三部曲的动态情报简报语言，不复制原作资产。
 
 **高信息密度，低注意力分散度；主体突出展示，细节饱和堆积；主体与细节共同活起来。声音语义统一，丰富而有序。** 工程内容真实、可解释，通用能力由成熟案例提炼。
 
@@ -10,7 +10,6 @@
 | --- | --- |
 | Agent 如何开工 | [AGENTS.md](AGENTS.md) |
 | 什么样的作品才好 | [DESIGN.md](DESIGN.md) |
-| 如何注册、选择与挂载视觉风格 | [styles/README.md](styles/README.md) |
 | 如何设计全片与镜头 | [DIRECTING.md](DIRECTING.md) |
 | 如何制作、审批、冻结与发布 | [WORKFLOW.md](WORKFLOW.md) |
 | 如何验收、回归及处理失败 | [QUALITY.md](QUALITY.md) |
